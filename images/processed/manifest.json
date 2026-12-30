@@ -1,0 +1,258 @@
+{
+  "ref-fasada-1": {
+    "kind": "owner",
+    "source": "original/IMG_1598895827892.jpg",
+    "crops": {
+      "4x3": [
+        480,
+        800
+      ],
+      "16x9": [
+        480,
+        800
+      ],
+      "1x1": [
+        480
+      ]
+    }
+  },
+  "ref-fasada-2": {
+    "kind": "owner",
+    "source": "original/IMG_20200815_162503.jpg",
+    "crops": {
+      "1x1": [
+        480
+      ]
+    }
+  },
+  "ref-fasada-3": {
+    "kind": "owner",
+    "source": "original/IMG_20200815_162543.jpg",
+    "crops": {
+      "1x1": [
+        480
+      ]
+    }
+  },
+  "stock-hero": {
+    "kind": "stock",
+    "source": "stock/svetel-interier.jpg",
+    "crops": {
+      "16x9": [
+        480,
+        800,
+        1200,
+        1920
+      ],
+      "4x3": [
+        480,
+        800,
+        1200,
+        1920
+      ]
+    }
+  },
+  "stock-ciscenje": {
+    "kind": "stock",
+    "source": "stock/ciscenje-okna.jpg",
+    "crops": {
+      "4x3": [
+        480,
+        800,
+        1200,
+        1920
+      ]
+    }
+  },
+  "stock-slikopleskarstvo": {
+    "kind": "stock",
+    "source": "stock/slikopleskarstvo-valjcek.jpg",
+    "crops": {
+      "4x3": [
+        480,
+        800,
+        1200,
+        1920
+      ]
+    }
+  },
+  "stock-talne-obloge": {
+    "kind": "stock",
+    "source": "stock/talne-obloge-interier.jpg",
+    "crops": {
+      "4x3": [
+        480,
+        800,
+        1200,
+        1920
+      ]
+    }
+  },
+  "stock-fasada": {
+    "kind": "stock",
+    "source": "stock/fasada-moderna-hisa.jpg",
+    "crops": {
+      "16x9": [
+        480,
+        800,
+        1200,
+        1920
+      ]
+    }
+  },
+  "stock-interier": {
+    "kind": "stock",
+    "source": "stock/hero-prenovljen-prostor.jpg",
+    "crops": {
+      "4x3": [
+        480,
+        800,
+        1200,
+        1920
+      ]
+    }
+  },
+  "stock-prenova": {
+    "kind": "stock",
+    "source": "stock/prenova-mansarda.jpg",
+    "crops": {
+      "4x3": [
+        480,
+        800,
+        1200,
+        1920
+      ]
+    }
+  },
+  "stock-prenova-hise": {
+    "kind": "stock",
+    "source": "stock/prenova-hise.jpg",
+    "crops": {
+      "4x3": [
+        480,
+        800,
+        1200,
+        1920
+      ]
+    }
+  },
+  "stock-prenova-stanovanja": {
+    "kind": "stock",
+    "source": "stock/prenova-stanovanja.jpg",
+    "crops": {
+      "4x3": [
+        480,
+        800,
+        1200,
+        1920
+      ],
+      "16x9": [
+        480,
+        800,
+        1200,
+        1920
+      ]
+    }
+  },
+  "stock-prenova-kopalnice": {
+    "kind": "stock",
+    "source": "stock/prenova-kopalnice.jpg",
+    "crops": {
+      "4x3": [
+        480,
+        800,
+        1200,
+        1920
+      ]
+    }
+  },
+  "stock-suhomontaza": {
+    "kind": "stock",
+    "source": "stock/suhomontaza.jpg",
+    "crops": {
+      "4x3": [
+        480,
+        800,
+        1200,
+        1920
+      ],
+      "16x9": [
+        480,
+        800,
+        1200,
+        1920
+      ]
+    }
+  },
+  "stock-ciscenje-2": {
+    "kind": "stock",
+    "source": "stock/ciscenje-razprsilo.jpg",
+    "crops": {
+      "16x9": [
+        480,
+        800,
+        1200,
+        1920
+      ]
+    }
+  },
+  "stock-pleskanje": {
+    "kind": "stock",
+    "source": "stock/pleskanje-valjcek.jpg",
+    "crops": {
+      "4x3": [
+        480,
+        800,
+        1200,
+        1920
+      ]
+    }
+  },
+  "stock-tapete": {
+    "kind": "stock",
+    "source": "stock/tapete-hotel.jpg",
+    "crops": {
+      "4x3": [
+        480,
+        800,
+        1200
+      ]
+    }
+  },
+  "stock-po-gradnji": {
+    "kind": "stock",
+    "source": "stock/ciscenje-prazno-stanovanje.jpg",
+    "crops": {
+      "4x3": [
+        480,
+        800,
+        1200,
+        1920
+      ]
+    }
+  },
+  "stock-pred": {
+    "kind": "stock",
+    "source": "stock/pred-prenovo.jpg",
+    "crops": {
+      "4x3": [
+        480,
+        800,
+        1200,
+        1920
+      ]
+    }
+  },
+  "stock-po": {
+    "kind": "stock",
+    "source": "stock/po-prenovi.jpg",
+    "crops": {
+      "4x3": [
+        480,
+        800,
+        1200,
+        1920
+      ]
+    }
+  }
+}

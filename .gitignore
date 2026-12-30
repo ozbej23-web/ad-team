@@ -1,0 +1,27 @@
+# This folder also holds other customers' work: ignore everything, then allow only the AD TEAM site
+/*
+!/.gitignore
+!/.github/
+!/README.md
+!/package.json
+!/package-lock.json
+!/tailwind.config.js
+!/index.html
+!/404.html
+!/prenove.html
+!/suhomontaza.html
+!/robots.txt
+!/sitemap.xml
+!/site.webmanifest
+!/favicon.svg
+!/favicon-32.png
+!/apple-touch-icon.png
+!/reviews.txt
+!/assets/
+!/images/
+!/scripts/
+!/src/
+/images/original/
+node_modules/
+dist/
+.env*

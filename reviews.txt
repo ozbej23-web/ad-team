@@ -1,0 +1,17 @@
+# ─────────────────────────────────────────────────────────────────────
+# GOOGLE OCENE – sem prilepite PRAVE ocene z Google profila AD TEAM.
+# Besedila, imena in ocene prepišite DOBESEDNO. Ničesar ne izmišljujte.
+# Vrstice, ki se začnejo z #, se ne upoštevajo.
+# Ko končate, zaženite:  npm run reviews  &&  npm run build:css
+#
+# Primer zapisa (odstranite # in vpišite prave podatke):
+#
+# OCENA: 5,0
+# STEVILO: 12
+# ---
+# IME: Ime P.
+# ZVEZDICE: 5
+# DATUM: pred 3 meseci
+# BESEDILO: Dobesedno besedilo ocene z Googla.
+# ---
+# ─────────────────────────────────────────────────────────────────────

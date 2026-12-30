@@ -1,0 +1,20 @@
+{
+  "name": "adteam-website",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "images": "node scripts/enhance.mjs && node scripts/brand-assets.cjs",
+    "build:css": "tailwindcss -i ./src/input.css -o ./assets/css/styles.css --minify",
+    "watch:css": "tailwindcss -i ./src/input.css -o ./assets/css/styles.css --watch",
+    "build": "npm run images && npm run reviews && npm run dist",
+    "reviews": "node scripts/reviews.mjs",
+    "dist": "npm run pages && npm run build:css && node scripts/dist.mjs",
+    "serve": "node scripts/serve.mjs",
+    "pages": "node scripts/pages.mjs"
+  },
+  "devDependencies": {
+    "sharp": "^0.33.5",
+    "tailwindcss": "^3.4.17"
+  }
+}

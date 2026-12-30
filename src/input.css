@@ -1,0 +1,147 @@
+/* Self-hosted Google Fonts (SIL Open Font License) – Inter + Manrope, latin + latin-ext (č, š, ž) */
+@font-face{font-family:'Inter';font-style:normal;font-weight:400 600;font-display:swap;src:url(../fonts/inter-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;}
+@font-face{font-family:'Inter';font-style:normal;font-weight:400 600;font-display:swap;src:url(../fonts/inter-latin.woff2) format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Manrope';font-style:normal;font-weight:600 800;font-display:swap;src:url(../fonts/manrope-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;}
+@font-face{font-family:'Manrope';font-style:normal;font-weight:600 800;font-display:swap;src:url(../fonts/manrope-latin.woff2) format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; scroll-padding-top: 5.5rem; -webkit-text-size-adjust: 100%; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body { @apply bg-cream font-sans text-graphite antialiased; font-feature-settings: 'cv11', 'ss01'; }
+  h1, h2, h3, h4 { @apply font-heading text-graphite; letter-spacing: -0.02em; }
+  ::selection { background: #E4DACB; color: #2B2E33; }
+  :focus-visible { outline: 2px solid #A65A41; outline-offset: 3px; border-radius: 6px; }
+  [hidden] { display: none !important; }
+}
+
+@layer components {
+  /* ── Buttons ───────────────────────────────────────────── */
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-xl px-6 py-3.5 font-heading text-[0.95rem] font-bold transition duration-200 ease-out; }
+  .btn svg { @apply h-5 w-5 shrink-0; }
+  .btn-primary { @apply bg-terracotta-600 text-white shadow-soft hover:-translate-y-0.5 hover:bg-terracotta-800 hover:shadow-lift; }
+  .btn-dark { @apply bg-graphite text-cream hover:-translate-y-0.5 hover:bg-graphite-600; }
+  .btn-light { @apply bg-cream text-graphite hover:-translate-y-0.5 hover:bg-white; }
+  .btn-ghost { @apply border border-white/40 bg-white/5 text-white hover:border-white/70 hover:bg-white/10; }
+  .btn-outline { @apply border border-graphite/20 text-graphite hover:border-graphite/50 hover:bg-white; }
+
+  /* ── Typography helpers ───────────────────────────────── */
+  .eyebrow { @apply mb-4 inline-flex items-center gap-2 font-heading text-xs font-bold uppercase tracking-[0.18em] text-terracotta-800; }
+  .eyebrow::before { content: ''; @apply h-px w-8 bg-terracotta; }
+  .eyebrow-light { @apply text-sand; }
+  .eyebrow-light::before { @apply bg-sand; }
+  .h2 { @apply text-[2rem] font-extrabold leading-[1.12] sm:text-4xl lg:text-[2.75rem]; }
+  .lead { @apply text-lg leading-relaxed text-muted; }
+
+  .section { @apply py-20 md:py-28; }
+
+  /* ── Image frames ─────────────────────────────────────── */
+  .img-frame { @apply relative overflow-hidden rounded-2xl bg-sand shadow-soft; }
+  .img-frame img { @apply h-full w-full object-cover transition-transform duration-700 ease-out; }
+  .group:hover .img-frame img, .img-frame:hover img { transform: scale(1.045); }
+
+  /* Duotone / tinted background photos */
+  .duotone { @apply relative isolate overflow-hidden; }
+  .duotone img { filter: grayscale(1) contrast(1.08) brightness(.95); }
+  .duotone::before { content: ''; @apply absolute inset-0 z-[1]; background: #B8684E; mix-blend-mode: multiply; opacity: .55; }
+  .duotone::after { content: ''; @apply absolute inset-0 z-[2]; background: linear-gradient(100deg, rgba(43,46,51,.94) 0%, rgba(43,46,51,.82) 45%, rgba(43,46,51,.45) 100%); }
+
+  /* Styled placeholder for missing photos */
+  .ph { @apply flex flex-col items-center justify-center gap-3 rounded-2xl border border-dashed border-sage/60 bg-sand p-6 text-center; }
+  .ph svg { @apply h-9 w-9 text-sage-700; }
+  .ph span { @apply font-heading text-xs font-bold uppercase tracking-[0.14em] text-muted; }
+
+  /* ── Cards, chips, badges ─────────────────────────────── */
+  .card { @apply rounded-2xl bg-white/70 p-7 shadow-soft ring-1 ring-graphite/5; }
+  .chip { @apply inline-flex items-center gap-2 rounded-full border border-graphite/10 bg-white/70 px-4 py-2 text-sm font-medium text-graphite transition hover:border-sage hover:bg-sage-100; }
+  .chip svg { @apply h-4 w-4 text-sage-700; }
+  .icon-badge { @apply inline-flex h-12 w-12 items-center justify-center rounded-xl bg-sage-100 text-sage-700; }
+  .icon-badge svg { @apply h-6 w-6; }
+
+  .check-list li { @apply relative pl-7; }
+  .check-list li::before { content: ''; @apply absolute left-0 top-[0.42em] h-4 w-4 rounded-full bg-sage-100; }
+  .check-list li::after { content: ''; @apply absolute left-[5px] top-[0.62em] h-[6px] w-[7px] -rotate-45 border-b-2 border-l-2 border-sage-700; }
+
+  /* ── Header ───────────────────────────────────────────── */
+  .site-header { @apply fixed inset-x-0 top-0 z-50 transition-all duration-300; background-image: linear-gradient(to bottom, rgba(43,46,51,.6), rgba(43,46,51,0)); }
+  .site-header.is-scrolled, .site-header.is-open { background-image: none; }
+  .site-header .nav-link { @apply rounded-lg px-3 py-2 text-[0.94rem] font-medium text-white/85 transition hover:text-white; }
+  .site-header .logo-text { @apply text-white; }
+  .site-header.is-scrolled, .site-header.is-open { @apply bg-cream shadow-soft; }
+  .site-header.is-scrolled .nav-link, .site-header.is-open .nav-link { @apply text-graphite/80 hover:text-graphite; }
+  .site-header.is-scrolled .logo-text, .site-header.is-open .logo-text { @apply text-graphite; }
+  .site-header.is-scrolled .menu-btn, .site-header.is-open .menu-btn { @apply text-graphite; }
+  .site-header.is-scrolled .header-phone, .site-header.is-open .header-phone { @apply text-graphite; }
+
+  /* ── Forms ────────────────────────────────────────────── */
+  .field label { @apply mb-1.5 block text-sm font-semibold text-graphite; }
+  .field input:not([type=file]), .field select, .field textarea {
+    @apply w-full rounded-xl border border-graphite/15 bg-white px-4 py-3 text-base text-graphite placeholder:text-muted/70 transition focus:border-terracotta-600 focus:outline-none focus:ring-2 focus:ring-terracotta/25;
+  }
+  .field select { @apply appearance-none bg-no-repeat pr-10; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232B2E33' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E"); background-position: right 0.9rem center; background-size: 1.1rem; }
+  .field .req { @apply text-terracotta-700; }
+
+  /* ── FAQ accordion ────────────────────────────────────── */
+  .faq-item { @apply border-b border-graphite/10; }
+  .faq-item summary { @apply flex cursor-pointer list-none items-start justify-between gap-6 py-6 font-heading text-lg font-bold text-graphite transition hover:text-terracotta-700; }
+  .faq-item summary::-webkit-details-marker { display: none; }
+  .faq-item .faq-icon { @apply relative mt-1 h-6 w-6 shrink-0 rounded-full bg-sand transition; }
+  .faq-item .faq-icon::before, .faq-item .faq-icon::after { content: ''; @apply absolute left-1/2 top-1/2 h-0.5 w-2.5 -translate-x-1/2 -translate-y-1/2 rounded bg-graphite transition-transform duration-300; }
+  .faq-item .faq-icon::after { transform: translate(-50%, -50%) rotate(90deg); }
+  .faq-item[open] .faq-icon { @apply bg-terracotta-600; }
+  .faq-item[open] .faq-icon::before, .faq-item[open] .faq-icon::after { @apply bg-white; }
+  .faq-item[open] .faq-icon::after { transform: translate(-50%, -50%) rotate(0deg); }
+  .faq-body { @apply max-w-prose pb-6 pr-10 leading-relaxed text-muted; }
+
+  /* ── Masonry gallery ──────────────────────────────────── */
+  .masonry { columns: 1; column-gap: 1.25rem; }
+  @media (min-width: 640px) { .masonry { columns: 2; } }
+  @media (min-width: 1024px) { .masonry { columns: 3; } }
+  .masonry > * { @apply mb-5 break-inside-avoid; }
+
+  /* ── Lightbox ─────────────────────────────────────────── */
+  .lightbox { @apply m-0 h-full max-h-none w-full max-w-none bg-transparent p-0; }
+  .lightbox::backdrop { background: rgba(31,33,37,.92); backdrop-filter: blur(4px); }
+  .lb-btn { @apply absolute z-10 inline-flex h-12 w-12 items-center justify-center rounded-full bg-cream/10 text-cream transition hover:bg-cream/25; }
+
+  /* ── Before / after slider ────────────────────────────── */
+  .ba { @apply relative aspect-[4/3] select-none overflow-hidden rounded-2xl shadow-soft; --pos: 50%; }
+  .ba img { @apply absolute inset-0 h-full w-full object-cover; }
+  .ba .ba-layer { @apply absolute inset-0 flex flex-col items-center justify-center gap-3 text-center; }
+  .ba .ba-layer:not(.ba-after) { padding-right: 50%; }
+  .ba .ba-layer.ba-after { padding-left: 50%; }
+  .ba .ba-layer svg { @apply h-9 w-9 text-sage-700; }
+  .ba .ba-layer span { @apply px-3 font-heading text-xs font-bold uppercase tracking-[0.1em] text-muted; }
+  .ba:focus-within { outline: 2px solid #A65A41; outline-offset: 3px; }
+  .ba .ba-after { clip-path: inset(0 0 0 var(--pos)); }
+  .ba .ba-handle { @apply pointer-events-none absolute inset-y-0 w-0.5 bg-cream; left: var(--pos); }
+  .ba .ba-handle::after { content: '⟷'; @apply absolute left-1/2 top-1/2 flex h-11 w-11 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-cream text-lg font-bold text-graphite shadow-lift; }
+  .ba input[type=range] { @apply absolute inset-0 z-10 h-full w-full cursor-ew-resize opacity-0; touch-action: pan-y; }
+  .ba .ba-tag { @apply absolute top-4 z-[5] rounded-full bg-graphite/80 px-3 py-1 text-xs font-bold uppercase tracking-wider text-cream; }
+
+  /* ── Renovation tabs (without JS all panels are visible) ── */
+  .tabs { @apply hidden; }
+  .js .tabs { @apply mb-5 grid grid-cols-3 gap-1.5 rounded-2xl bg-cream p-1.5 shadow-soft; }
+  .tab { @apply flex flex-col items-center justify-center gap-1.5 rounded-xl px-2 py-3 font-heading text-sm font-bold text-graphite transition hover:bg-sand/60 sm:flex-row sm:gap-2.5 sm:text-base; }
+  .tab svg { @apply h-5 w-5 shrink-0 text-sage-700; }
+  .tab[aria-selected=true] { @apply bg-graphite text-cream; }
+  .tab[aria-selected=true] svg { @apply text-sand; }
+  .tab-panel { @apply mb-6 grid overflow-hidden rounded-3xl bg-cream shadow-soft lg:grid-cols-2; }
+  .js .tab-panel { @apply mb-0; }
+
+  /* ── Renovation timeline ──────────────────────────────── */
+  .timeline li { @apply relative flex gap-5 pb-8; }
+  .timeline li:not(.is-last)::before { content: ''; @apply absolute bottom-0 left-[1.375rem] top-11 w-0.5 -translate-x-1/2 bg-dusty/40; }
+  .timeline .is-last { @apply pb-0; }
+  .timeline-dot { @apply flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-graphite font-heading font-extrabold text-cream; }
+  .timeline .is-last .timeline-dot { @apply bg-terracotta-600 text-white; }
+  .timeline h3 { @apply pt-2; }
+
+  /* ── Scroll reveal (only when JS is running) ──────────── */
+  .js .reveal { opacity: 0; transform: translateY(18px); transition: opacity .7s ease, transform .7s ease; transition-delay: var(--d, 0ms); }
+  .js .reveal.is-in { opacity: 1; transform: none; }
+  @media (prefers-reduced-motion: reduce) { .js .reveal { opacity: 1; transform: none; transition: none; } }
+}
